@@ -1,0 +1,12 @@
+2026-12-02 18:06:09.431 Df SidecarRelay[9122:5956c8] [com.apple.sidecar:relay] PID 12365/246FFF01: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 18:06:09.471 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] Queuing send event ID 'com.apple.sidecar', XID 0x287E30E8 (0 send(s) pending)
+2026-12-02 18:06:09.501 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] Queuing send event ID 'com.apple.sidecar', XID 0x287E30E9 (1 send(s) pending)
+2026-12-02 18:06:09.502 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] Queuing send event ID 'com.apple.sidecar', XID 0x287E30EA (2 send(s) pending)
+2026-12-02 18:06:09.547 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] SendEventID 'com.apple.sidecar', XID 0x287E30E8, <9291e4c4c0b026df505c3522f544d2e3> (105 bytes) on link type Direct
+2026-12-02 18:06:09.547 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] SendEventID 'com.apple.sidecar', XID 0x287E30E9, <7214826ec2a87d7c4d7c233ac86c1fb6> (114 bytes) on link type Direct
+2026-12-02 18:06:09.548 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] SendEventID 'com.apple.sidecar', XID 0x287E30EA, <0aed30f29b5ee2f4cca42eaeb91cd3ed> (117 bytes) on link type Direct
+2026-12-02 18:06:09.614 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] SendEventID 'com.apple.sidecar', XID 0x287E30EC, <2c81d5486d455cd266e3b5bba3c8b434> (809 bytes) on link type Direct
+2026-12-02 18:06:09.700 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] Received event ID 'com.apple.sidecar', XID 0x14A9FA59, 1 keys, from 00000000-0000-0000-0000-000000000000
+2026-12-02 18:06:10.317 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] Received event ID 'com.apple.sidecar', XID 0x14A9FA5C, 2 keys, from 00000000-0000-0000-0000-000000000000
+2026-12-02 18:06:11.476 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] SendEventID 'com.apple.sidecar', XID 0x287E30ED, <b75fc9bfbc159f514fbd383cf1e6a6f0> (136 bytes) on link type Direct
+2026-12-02 18:06:11.480 Df rapportd[12316:595151] [com.apple.rapport:RDLinkCnx] [3] SendEventID 'com.apple.sidecar', XID 0x287E30EE, <c20b5f07974dee5a98f85a3e423fe585> (109 bytes) on link type Direct

@@ -1,0 +1,62 @@
+2026-12-02 17:58:34.486 Df SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] PID 11820/48CFCA72: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 17:58:34.522 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [78] Queuing send event ID 'com.apple.sidecar', XID 0x35462C46 (0 send(s) pending)
+2026-12-02 17:58:34.561 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [78] Queuing send event ID 'com.apple.sidecar', XID 0x35462C47 (1 send(s) pending)
+2026-12-02 17:58:34.561 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [78] Queuing send event ID 'com.apple.sidecar', XID 0x35462C48 (2 send(s) pending)
+2026-12-02 17:58:34.637 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [78] Queuing send event ID 'com.apple.sidecar', XID 0x35462C49 (3 send(s) pending)
+2026-12-02 17:58:34.750 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [78] SendEventID 'com.apple.sidecar', XID 0x35462C46, <71c3dce988b3c89ca11fe31eeb97d129> (105 bytes) on link type Direct
+2026-12-02 17:58:34.769 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [78] SendEventID 'com.apple.sidecar', XID 0x35462C47, <495d1e32f05de3760e1712391b4666f3> (114 bytes) on link type Direct
+2026-12-02 17:58:34.771 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [78] SendEventID 'com.apple.sidecar', XID 0x35462C48, <32ecc68482a9e74807788e71174c7d02> (117 bytes) on link type Direct
+2026-12-02 17:58:34.778 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [78] SendEventID 'com.apple.sidecar', XID 0x35462C49, <943a119d861d715e0a7a5972fc565015> (810 bytes) on link type Direct
+2026-12-02 17:58:44.488 E  SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] IDS 00000000:local:6D4853A1: Close Session: SidecarErrorDomain (-201) <private>
+2026-12-02 17:58:44.489 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [78] SendEventID 'com.apple.sidecar', XID 0x35462C4B, <1ce3808cc41beeab774cb0cb530af0d2> (108 bytes) on link type Direct
+2026-12-02 17:58:47.112 Df SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] PID 12002/462BFD85: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 17:58:47.128 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] Queuing send event ID 'com.apple.sidecar', XID 0xC94E6E95 (0 send(s) pending)
+2026-12-02 17:58:47.135 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] Queuing send event ID 'com.apple.sidecar', XID 0xC94E6E96 (1 send(s) pending)
+2026-12-02 17:58:47.135 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] Queuing send event ID 'com.apple.sidecar', XID 0xC94E6E97 (2 send(s) pending)
+2026-12-02 17:58:47.179 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] SendEventID 'com.apple.sidecar', XID 0xC94E6E95, <f71744109673c35f3f96305a56ca090d> (109 bytes) on link type Direct
+2026-12-02 17:58:47.182 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] SendEventID 'com.apple.sidecar', XID 0xC94E6E96, <da65233c1ced3abe1e94d510a3dd940b> (118 bytes) on link type Direct
+2026-12-02 17:58:47.185 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] SendEventID 'com.apple.sidecar', XID 0xC94E6E97, <e96cc37245df1cb57acb6187a904dcdc> (121 bytes) on link type Direct
+2026-12-02 17:58:47.207 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] SendEventID 'com.apple.sidecar', XID 0xC94E6E99, <dbf5db7bd1327ba7e3c5b824210e1e09> (814 bytes) on link type Direct
+2026-12-02 17:58:57.114 E  SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] IDS 00000000:local:50C36D07: Close Session: SidecarErrorDomain (-201) <private>
+2026-12-02 17:58:57.116 Df rapportd[642:5908c0] [com.apple.rapport:RDLinkCnx] [79] SendEventID 'com.apple.sidecar', XID 0xC94E6E9A, <4ca2871e631113f4858784d4e773332f> (112 bytes) on link type Direct
+2026-12-02 17:59:01.759 Df SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] PID 12013/A946657D: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 17:59:01.774 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] Queuing send event ID 'com.apple.sidecar', XID 0x83E2AAB (0 send(s) pending)
+2026-12-02 17:59:01.781 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] Queuing send event ID 'com.apple.sidecar', XID 0x83E2AAC (1 send(s) pending)
+2026-12-02 17:59:01.781 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] Queuing send event ID 'com.apple.sidecar', XID 0x83E2AAD (2 send(s) pending)
+2026-12-02 17:59:01.836 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] SendEventID 'com.apple.sidecar', XID 0x83E2AAB, <c5196265a2a6719bb3dd931a35bfed7e> (105 bytes) on link type Direct
+2026-12-02 17:59:01.838 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] SendEventID 'com.apple.sidecar', XID 0x83E2AAC, <76d6076cc81b7114880547e3ce8de5ab> (118 bytes) on link type Direct
+2026-12-02 17:59:01.839 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] SendEventID 'com.apple.sidecar', XID 0x83E2AAD, <6f431a915aed93454caeffe400e2e10a> (121 bytes) on link type Direct
+2026-12-02 17:59:01.847 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [80] SendEventID 'com.apple.sidecar', XID 0x83E2AAF, <fefb9b62a716a13f3a0429974568a608> (813 bytes) on link type Direct
+2026-12-02 17:59:11.761 E  SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] IDS 00000000:local:407C7566: Close Session: SidecarErrorDomain (-201) <private>
+2026-12-02 17:59:11.763 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [80] SendEventID 'com.apple.sidecar', XID 0x83E2AB0, <df19f4409c7ed9a27e54d9cd436c022b> (108 bytes) on link type Direct
+2026-12-02 17:59:11.882 Df SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] PID 12013/9632D464: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 17:59:11.900 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] Queuing send event ID 'com.apple.sidecar', XID 0x3512FA16 (0 send(s) pending)
+2026-12-02 17:59:12.003 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] Queuing send event ID 'com.apple.sidecar', XID 0x3512FA17 (1 send(s) pending)
+2026-12-02 17:59:12.003 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] Queuing send event ID 'com.apple.sidecar', XID 0x3512FA18 (2 send(s) pending)
+2026-12-02 17:59:12.004 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] Queuing send event ID 'com.apple.sidecar', XID 0x3512FA19 (3 send(s) pending)
+2026-12-02 17:59:12.073 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] SendEventID 'com.apple.sidecar', XID 0x3512FA16, <358ee393ab9e0861c9cc900d4514bfcb> (105 bytes) on link type Direct
+2026-12-02 17:59:12.077 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] SendEventID 'com.apple.sidecar', XID 0x3512FA17, <e9fb62b4a50c1086b174e3fa831acb23> (118 bytes) on link type Direct
+2026-12-02 17:59:12.077 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] SendEventID 'com.apple.sidecar', XID 0x3512FA18, <c96f9c43132d9ea5fe2ac5e16b2e48a8> (121 bytes) on link type Direct
+2026-12-02 17:59:12.079 Df rapportd[642:5908c1] [com.apple.rapport:RDLinkCnx] [81] SendEventID 'com.apple.sidecar', XID 0x3512FA19, <99206c1afe1b3dfeadd479add969601e> (816 bytes) on link type Direct
+2026-12-02 17:59:21.884 E  SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] IDS 00000000:local:463BDB65: Close Session: SidecarErrorDomain (-201) <private>
+2026-12-02 17:59:21.884 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [81] SendEventID 'com.apple.sidecar', XID 0x3512FA1B, <7d90a1336f32c40ddd27d3a628fb9be9> (108 bytes) on link type Direct
+2026-12-02 17:59:24.459 Df SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] PID 12043/65EF3E39: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 17:59:24.485 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] Queuing send event ID 'com.apple.sidecar', XID 0xA1A05D0B (0 send(s) pending)
+2026-12-02 17:59:24.509 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] Queuing send event ID 'com.apple.sidecar', XID 0xA1A05D0C (1 send(s) pending)
+2026-12-02 17:59:24.510 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] Queuing send event ID 'com.apple.sidecar', XID 0xA1A05D0D (2 send(s) pending)
+2026-12-02 17:59:24.579 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] SendEventID 'com.apple.sidecar', XID 0xA1A05D0B, <1caedeebf678c55a7b322deb666aab12> (109 bytes) on link type Direct
+2026-12-02 17:59:24.581 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] SendEventID 'com.apple.sidecar', XID 0xA1A05D0C, <39360225f3c0368db61eb2597854ddfe> (118 bytes) on link type Direct
+2026-12-02 17:59:24.581 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] SendEventID 'com.apple.sidecar', XID 0xA1A05D0D, <1e01eb3ece45572acae687cc41cbe561> (121 bytes) on link type Direct
+2026-12-02 17:59:24.585 Df rapportd[642:590c38] [com.apple.rapport:RDLinkCnx] [82] SendEventID 'com.apple.sidecar', XID 0xA1A05D0F, <7b47a45ba4c2896f05dc2ea4c9388e4d> (816 bytes) on link type Direct
+2026-12-02 17:59:34.461 E  SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] IDS 00000000:local:2927AC17: Close Session: SidecarErrorDomain (-201) <private>
+2026-12-02 17:59:34.462 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [82] SendEventID 'com.apple.sidecar', XID 0xA1A05D10, <ebe2b997e8933fa786ca0ead7716c14b> (112 bytes) on link type Direct
+2026-12-02 17:59:38.975 Df SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] PID 12049/97D52C84: Connecting to IDS 00000000 'com.apple.sidecar.display'
+2026-12-02 17:59:39.029 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] Queuing send event ID 'com.apple.sidecar', XID 0x335A5D90 (0 send(s) pending)
+2026-12-02 17:59:39.048 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] Queuing send event ID 'com.apple.sidecar', XID 0x335A5D91 (1 send(s) pending)
+2026-12-02 17:59:39.048 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] Queuing send event ID 'com.apple.sidecar', XID 0x335A5D92 (2 send(s) pending)
+2026-12-02 17:59:39.076 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] SendEventID 'com.apple.sidecar', XID 0x335A5D90, <64f5bd0d3e44e861420a9331e58292b5> (105 bytes) on link type Direct
+2026-12-02 17:59:39.077 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] SendEventID 'com.apple.sidecar', XID 0x335A5D91, <b16637bb2ee2c70e8ee43b05986d617c> (118 bytes) on link type Direct
+2026-12-02 17:59:39.077 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] SendEventID 'com.apple.sidecar', XID 0x335A5D92, <560a537bf655db3b37f49cb36e0f852b> (121 bytes) on link type Direct
+2026-12-02 17:59:39.078 Df rapportd[642:590c56] [com.apple.rapport:RDLinkCnx] [83] SendEventID 'com.apple.sidecar', XID 0x335A5D94, <409546b85ac144a298e8a0792cc76fa3> (816 bytes) on link type Direct
+2026-12-02 17:59:48.983 E  SidecarRelay[9122:5909f2] [com.apple.sidecar:relay] IDS 00000000:local:67A5A0AF: Close Session: SidecarErrorDomain (-201) <private>
+2026-12-02 17:59:48.984 Df rapportd[642:5914d1] [com.apple.rapport:RDLinkCnx] [83] SendEventID 'com.apple.sidecar', XID 0x335A5D95, <86a92bd0923af726bef8c204ffa1cf3f> (108 bytes) on link type Direct
