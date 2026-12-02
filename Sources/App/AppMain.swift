@@ -67,7 +67,18 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let ok2 = hk.register(keyCode: HotKeys.extend, modifiers: HotKeys.mods) { c.connect(mode: .extend) }
         let ok3 = hk.register(keyCode: HotKeys.mirror, modifiers: HotKeys.mods) { c.connect(mode: .mirror) }
         c.note(ok1 && ok2 && ok3 ? "Hotkeys: \(HotKeys.description)" : "Some hotkeys could not be registered (already in use)")
+        DockSupport.apply()
     }
+
+    /// Dock-icon click, or opening the app again from Finder/Spotlight while it runs:
+    /// open the panel. Also the way back in if both the Dock icon and the menu-bar icon are hidden.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        DockSupport.showPanel(controller: controller)
+        return false
+    }
+
+    /// Closing the panel window must not quit the app.
+    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { false }
 }
 
 struct SidecarConnectApp: App {

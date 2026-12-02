@@ -36,6 +36,7 @@ struct MenuContent: View {
     @ObservedObject var c: ConnectionController
     @State private var showLog = false
     @State private var launchAtLogin = SMAppService.mainApp.status == .enabled
+    @State private var showInDock = DockSupport.showInDock
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -97,6 +98,10 @@ struct MenuContent: View {
                         do { if on { try SMAppService.mainApp.register() } else { try SMAppService.mainApp.unregister() } }
                         catch { c.note("Launch at login: \(error.localizedDescription)"); launchAtLogin = !on }
                     }
+                Toggle("Show in Dock", isOn: $showInDock)
+                    .toggleStyle(.checkbox)
+                    .onChange(of: showInDock) { on in DockSupport.showInDock = on }
+                    .help("Click the Dock icon to open this panel. If off and the menu-bar icon is hidden, open the app again from Applications to get the panel.")
                 Spacer()
                 Button("Quit") { NSApp.terminate(nil) }.keyboardShortcut("q")
             }

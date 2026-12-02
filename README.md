@@ -5,6 +5,9 @@ Menu-bar app (macOS 13+) that connects your Mac to your iPad via Sidecar using t
 
 ## Use
 - Click the iPad icon in the menu bar → **Connect**. Pick **Extend** / **Mirror** in the segmented control (switches live when connected).
+- **Show in Dock** (on by default): the app also gets a Dock icon; clicking it opens the panel in a window.
+  Useful when the menu-bar icon is hidden behind the notch. Untick it in the panel to go menu-bar-only;
+  opening the app again from Applications/Spotlight always brings the panel back.
 - Hotkeys: **⌃⌥⌘I** connect/disconnect/cancel · **⌃⌥⌘E** connect extended · **⌃⌥⌘M** connect mirrored.
 - Menu bar shows: idle icon · `Connecting…` · `Retrying (Bluetooth is off)` · `USB`/`Wi-Fi` when connected · `Failed` (open the menu for the reason).
 
